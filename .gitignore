@@ -1,0 +1,10 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+typechain-types/
+types/
+screenshots/local-*.png
+.env
+.env.*
+!.env.example
